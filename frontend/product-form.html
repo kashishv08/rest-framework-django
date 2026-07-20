@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopDash — Add / Edit Product</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"
+        ><i class="fa-solid fa-store"></i> ShopDash</a
+      >
+    </header>
+
+    <nav>
+      <a href="index.html" class="nav-link"
+        ><i class="fa-solid fa-chart-pie"></i> Dashboard</a
+      >
+      <a href="products.html" class="nav-link"
+        ><i class="fa-solid fa-box-open"></i> Products</a
+      >
+      <a href="collections.html" class="nav-link"
+        ><i class="fa-solid fa-layer-group"></i> Collections</a
+      >
+    </nav>
+
+    <div class="container">
+      <div class="form-page">
+        <div
+          style="margin-bottom: 1.5rem; font-size: 0.85rem; color: var(--text2)"
+        >
+          <a
+            href="products.html"
+            style="color: var(--text2); text-decoration: none"
+            >Products</a
+          >
+          <span style="margin: 0 0.5rem">›</span>
+          <span style="color: var(--text)">Add Product</span>
+        </div>
+
+        <div class="form-card">
+          <div class="form-title">
+            <i
+              class="fa-solid fa-plus"
+              style="color: #6c63ff; margin-right: 0.5rem"
+            ></i
+            >Add New Product
+          </div>
+
+          <form id="productForm" action="#" method="post">
+            <div class="form-group">
+              <label for="title">Product Title</label>
+              <input
+                type="text"
+                id="title"
+                name="title"
+                placeholder="e.g. Dosa, Spring Roll…"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="description">Description</label>
+              <textarea
+                id="description"
+                name="description"
+                placeholder="Describe the product…"
+              ></textarea>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="price">Price (₹)</label>
+                <input
+                  type="number"
+                  id="price"
+                  name="price"
+                  placeholder="0.00"
+                  step="0.01"
+                  min="0"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="collection">Collection</label>
+                <select id="collection" name="collection" required>
+                  <option value="">Select collection…</option>
+                  <option value="1">Food Items</option>
+                  <option value="2">Drinks</option>
+                  <option value="4">Street Food</option>
+                  <option value="5">Fruits</option>
+                  <option value="6">Beverages</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <a href="products.html" class="btn btn-ghost"
+                ><i class="fa-solid fa-xmark"></i> Cancel</a
+              >
+              <button type="submit" class="btn btn-primary">
+                <i class="fa-solid fa-save"></i> Save Product
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

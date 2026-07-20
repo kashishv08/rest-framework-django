@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopDash — Collections</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .coll-detail-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        overflow: hidden;
+        animation: fadeUp 0.4s ease both;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+      .coll-detail-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+      }
+      .coll-banner {
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+      }
+      .coll-body {
+        padding: 1.25rem;
+      }
+      .coll-title {
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-bottom: 0.4rem;
+      }
+      .coll-info {
+        font-size: 0.85rem;
+        color: var(--text2);
+        margin-bottom: 1rem;
+      }
+      .coll-info span {
+        color: #6c63ff;
+        font-weight: 600;
+      }
+      .coll-footer {
+        padding: 0.75rem 1.25rem;
+        border-top: 1px solid var(--border);
+        display: flex;
+        gap: 0.5rem;
+        justify-content: flex-end;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"
+        ><i class="fa-solid fa-store"></i> ShopDash</a
+      >
+      <div class="header-actions">
+        <a href="collection-form.html" class="btn btn-primary">
+          <i class="fa-solid fa-plus"></i> Add Collection
+        </a>
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html" class="nav-link"
+        ><i class="fa-solid fa-chart-pie"></i> Dashboard</a
+      >
+      <a href="products.html" class="nav-link"
+        ><i class="fa-solid fa-box-open"></i> Products</a
+      >
+      <a href="collections.html" class="nav-link active"
+        ><i class="fa-solid fa-layer-group"></i> Collections</a
+      >
+    </nav>
+
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 1.5rem">
+        <div class="section-title">
+          <i class="fa-solid fa-layer-group" style="color: #6c63ff"></i> All
+          Collections
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="coll-detail-card" style="animation-delay: 0s">
+          <div class="coll-banner grad-1">🍛</div>
+          <div class="coll-body">
+            <div class="coll-title">Food Items</div>
+            <div class="coll-info">
+              <span>4</span> products in this collection
+            </div>
+          </div>
+          <div class="coll-footer">
+            <a href="collection-form.html?id=1" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="coll-detail-card" style="animation-delay: 0.05s">
+          <div class="coll-banner grad-2">🥤</div>
+          <div class="coll-body">
+            <div class="coll-title">Drinks</div>
+            <div class="coll-info">
+              <span>2</span> products in this collection
+            </div>
+          </div>
+          <div class="coll-footer">
+            <a href="collection-form.html?id=2" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="coll-detail-card" style="animation-delay: 0.1s">
+          <div class="coll-banner grad-3">🌮</div>
+          <div class="coll-body">
+            <div class="coll-title">Street Food</div>
+            <div class="coll-info">
+              <span>2</span> products in this collection
+            </div>
+          </div>
+          <div class="coll-footer">
+            <a href="collection-form.html?id=4" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="coll-detail-card" style="animation-delay: 0.15s">
+          <div class="coll-banner grad-4">🍎</div>
+          <div class="coll-body">
+            <div class="coll-title">Fruits</div>
+            <div class="coll-info">
+              <span>1</span> products in this collection
+            </div>
+          </div>
+          <div class="coll-footer">
+            <a href="collection-form.html?id=5" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="coll-detail-card" style="animation-delay: 0.2s">
+          <div class="coll-banner grad-5">🧃</div>
+          <div class="coll-body">
+            <div class="coll-title">Beverages</div>
+            <div class="coll-info">
+              <span>2</span> products in this collection
+            </div>
+          </div>
+          <div class="coll-footer">
+            <a href="collection-form.html?id=6" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

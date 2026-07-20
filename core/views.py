@@ -1,9 +1,10 @@
+from .serializers import WriteProductSerialize
+from .serializers import ReadProductSerializer
 from rest_framework.views import APIView
 from django.db.models import Count
 from .serializers import CollectionSerializer
 from .models import Collection
 from django.shortcuts import get_object_or_404
-from .serializers import ProductSerialize
 from .models import Product
 from django.shortcuts import render
 from rest_framework.response import Response
@@ -14,7 +15,11 @@ from rest_framework.viewsets import ModelViewSet
 # Create your views here.
 class ProductModelView(ModelViewSet):
     queryset = Product.objects.all()
-    serializer_class = ProductSerialize
+    def get_serializer_class(self):
+        if self.request.method == "GET":
+            return ReadProductSerializer
+        return WriteProductSerialize
+
 
 class CollectionModelView(ModelViewSet):
     queryset = Collection.objects.all()

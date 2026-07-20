@@ -3,9 +3,186 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>ShopDash — Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <script src="index.js"></script>
+    <header>
+      <a href="index.html" class="logo"
+        ><i class="fa-solid fa-store"></i> ShopDash</a
+      >
+      <div class="header-actions">
+        <a href="product-form.html" class="btn btn-primary">
+          <i class="fa-solid fa-plus"></i> Add Product
+        </a>
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html" class="nav-link active"
+        ><i class="fa-solid fa-chart-pie"></i> Dashboard</a
+      >
+      <a href="products.html" class="nav-link"
+        ><i class="fa-solid fa-box-open"></i> Products</a
+      >
+      <a href="collections.html" class="nav-link"
+        ><i class="fa-solid fa-layer-group"></i> Collections</a
+      >
+    </nav>
+
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-icon">📦</div>
+          <div class="stat-label">Total Products</div>
+          <div class="stat-value purple" id="stat-products">11</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🗂️</div>
+          <div class="stat-label">Collections</div>
+          <div class="stat-value pink" id="stat-collections">5</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">💰</div>
+          <div class="stat-label">Avg Price</div>
+          <div class="stat-value green" id="stat-avg">₹145</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🏷️</div>
+          <div class="stat-label">Total Value</div>
+          <div class="stat-value yellow" id="stat-total">₹1,600</div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div class="section-title">
+          <i class="fa-solid fa-layer-group" style="color: #6c63ff"></i>
+          Collections
+        </div>
+        <a href="collections.html" class="btn btn-ghost btn-sm">View All →</a>
+      </div>
+      <div class="collections-grid">
+        <div class="collection-card" style="animation-delay: 0s">
+          <div class="coll-icon ic-1">🍛</div>
+          <div>
+            <div class="coll-name">Food Items</div>
+            <div class="coll-count"><span>4</span> products</div>
+          </div>
+        </div>
+        <div class="collection-card" style="animation-delay: 0.05s">
+          <div class="coll-icon ic-2">🥤</div>
+          <div>
+            <div class="coll-name">Drinks</div>
+            <div class="coll-count"><span>2</span> products</div>
+          </div>
+        </div>
+        <div class="collection-card" style="animation-delay: 0.1s">
+          <div class="coll-icon ic-3">🌮</div>
+          <div>
+            <div class="coll-name">Street Food</div>
+            <div class="coll-count"><span>2</span> products</div>
+          </div>
+        </div>
+        <div class="collection-card" style="animation-delay: 0.15s">
+          <div class="coll-icon ic-4">🍎</div>
+          <div>
+            <div class="coll-name">Fruits</div>
+            <div class="coll-count"><span>1</span> products</div>
+          </div>
+        </div>
+        <div class="collection-card" style="animation-delay: 0.2s">
+          <div class="coll-icon ic-5">🧃</div>
+          <div>
+            <div class="coll-name">Beverages</div>
+            <div class="coll-count"><span>2</span> products</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div class="section-title">
+          <i class="fa-solid fa-box-open" style="color: #ff6584"></i> Recent
+          Products
+        </div>
+        <a href="products.html" class="btn btn-ghost btn-sm">View All →</a>
+      </div>
+      <div class="grid">
+        <div class="product-card" style="animation-delay: 0s">
+          <div class="card-header grad-1">
+            🍛
+            <div class="collection-badge">Food Items</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Dosa</div>
+            <div class="card-desc">yummy yummy</div>
+            <div class="card-prices">
+              <div class="price-main">₹150</div>
+              <div class="price-gst">with GST: <span>₹345.00</span></div>
+            </div>
+            <div class="card-meta">ID: #1</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=1" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.04s">
+          <div class="card-header grad-2">
+            🌯
+            <div class="collection-badge">Food Items</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Spring Roll</div>
+            <div class="card-desc">spicyy spicyy spicyy</div>
+            <div class="card-prices">
+              <div class="price-main">₹50</div>
+              <div class="price-gst">with GST: <span>₹115.00</span></div>
+            </div>
+            <div class="card-meta">ID: #2</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=2" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.08s">
+          <div class="card-header grad-3">
+            🥤
+            <div class="collection-badge">Drinks</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Cold Drink</div>
+            <div class="card-desc">COOL COOOL</div>
+            <div class="card-prices">
+              <div class="price-main">₹20</div>
+              <div class="price-gst">with GST: <span>₹46.00</span></div>
+            </div>
+            <div class="card-meta">ID: #3</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=3" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>

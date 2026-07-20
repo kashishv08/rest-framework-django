@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopDash — Products</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"
+        ><i class="fa-solid fa-store"></i> ShopDash</a
+      >
+      <div class="header-actions">
+        <a href="product-form.html" class="btn btn-primary">
+          <i class="fa-solid fa-plus"></i> Add Product
+        </a>
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html" class="nav-link"
+        ><i class="fa-solid fa-chart-pie"></i> Dashboard</a
+      >
+      <a href="products.html" class="nav-link active"
+        ><i class="fa-solid fa-box-open"></i> Products</a
+      >
+      <a href="collections.html" class="nav-link"
+        ><i class="fa-solid fa-layer-group"></i> Collections</a
+      >
+    </nav>
+
+    <div class="container">
+      <div class="filter-bar">
+        <span class="filter-label">Collection:</span>
+        <a href="products.html" class="tab active">All</a>
+        <a href="#" class="tab">Food Items</a>
+        <a href="#" class="tab">Drinks</a>
+        <a href="#" class="tab">Street Food</a>
+        <a href="#" class="tab">Fruits</a>
+        <a href="#" class="tab">Beverages</a>
+      </div>
+
+      <div class="search-wrap">
+        <i class="fa-solid fa-search"></i>
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Search products by name or description…"
+        />
+      </div>
+
+      <div class="grid">
+        <div class="product-card" style="animation-delay: 0s">
+          <div class="card-header grad-1">
+            🍛
+            <div class="collection-badge">Food Items</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Dosa</div>
+            <div class="card-desc">yummy yummy</div>
+            <div class="card-prices">
+              <div class="price-main">₹150</div>
+              <div class="price-gst">with GST: <span>₹345.00</span></div>
+            </div>
+            <div class="card-meta">ID: #1 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=1" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.04s">
+          <div class="card-header grad-2">
+            🌯
+            <div class="collection-badge">Food Items</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Spring Roll</div>
+            <div class="card-desc">spicyy spicyy spicyy spicyy spicyy</div>
+            <div class="card-prices">
+              <div class="price-main">₹50</div>
+              <div class="price-gst">with GST: <span>₹115.00</span></div>
+            </div>
+            <div class="card-meta">ID: #2 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=2" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.08s">
+          <div class="card-header grad-3">
+            🥤
+            <div class="collection-badge">Drinks</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Cold Drink</div>
+            <div class="card-desc">COOL COOOL</div>
+            <div class="card-prices">
+              <div class="price-main">₹20</div>
+              <div class="price-gst">with GST: <span>₹46.00</span></div>
+            </div>
+            <div class="card-meta">ID: #3 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=3" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.12s">
+          <div class="card-header grad-4">
+            🍶
+            <div class="collection-badge">Drinks</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">CoCo Cola</div>
+            <div class="card-desc">cool</div>
+            <div class="card-prices">
+              <div class="price-main">₹20</div>
+              <div class="price-gst">with GST: <span>₹46.00</span></div>
+            </div>
+            <div class="card-meta">ID: #4 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=4" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.16s">
+          <div class="card-header grad-5">
+            🍟
+            <div class="collection-badge">Food Items</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Kurkure</div>
+            <div class="card-desc">tasty</div>
+            <div class="card-prices">
+              <div class="price-main">₹10</div>
+              <div class="price-gst">with GST: <span>₹23.00</span></div>
+            </div>
+            <div class="card-meta">ID: #6 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=6" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.2s">
+          <div class="card-header grad-1">
+            🧂
+            <div class="collection-badge">Food Items</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Lays</div>
+            <div class="card-desc">onion flavor</div>
+            <div class="card-prices">
+              <div class="price-main">₹13</div>
+              <div class="price-gst">with GST: <span>₹29.90</span></div>
+            </div>
+            <div class="card-meta">ID: #8 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=8" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.24s">
+          <div class="card-header grad-2">
+            🍎
+            <div class="collection-badge">Fruits</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Apple</div>
+            <div class="card-desc">Apple description</div>
+            <div class="card-prices">
+              <div class="price-main">₹1,234</div>
+              <div class="price-gst">with GST: <span>₹2,838.20</span></div>
+            </div>
+            <div class="card-meta">ID: #10 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=10" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.28s">
+          <div class="card-header grad-3">
+            🍔
+            <div class="collection-badge">Street Food</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Burger</div>
+            <div class="card-desc">burger description</div>
+            <div class="card-prices">
+              <div class="price-main">₹1</div>
+              <div class="price-gst">with GST: <span>₹2.30</span></div>
+            </div>
+            <div class="card-meta">ID: #11 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=11" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card" style="animation-delay: 0.32s">
+          <div class="card-header grad-4">
+            🍔
+            <div class="collection-badge">Street Food</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">New Burger</div>
+            <div class="card-desc">new burger description</div>
+            <div class="card-prices">
+              <div class="price-main">₹2</div>
+              <div class="price-gst">with GST: <span>₹4.60</span></div>
+            </div>
+            <div class="card-meta">ID: #12 &nbsp;|&nbsp; Added: 2026-07-20</div>
+          </div>
+          <div class="card-footer">
+            <a href="product-form.html?id=12" class="btn btn-edit btn-sm"
+              ><i class="fa-solid fa-pen"></i> Edit</a
+            >
+            <button class="btn btn-danger btn-sm">
+              <i class="fa-solid fa-trash"></i> Delete
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

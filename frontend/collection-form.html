@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopDash — Add / Edit Collection</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"
+        ><i class="fa-solid fa-store"></i> ShopDash</a
+      >
+    </header>
+
+    <nav>
+      <a href="index.html" class="nav-link"
+        ><i class="fa-solid fa-chart-pie"></i> Dashboard</a
+      >
+      <a href="products.html" class="nav-link"
+        ><i class="fa-solid fa-box-open"></i> Products</a
+      >
+      <a href="collections.html" class="nav-link active"
+        ><i class="fa-solid fa-layer-group"></i> Collections</a
+      >
+    </nav>
+
+    <div class="container">
+      <div class="form-page">
+        <div
+          style="margin-bottom: 1.5rem; font-size: 0.85rem; color: var(--text2)"
+        >
+          <a
+            href="collections.html"
+            style="color: var(--text2); text-decoration: none"
+            >Collections</a
+          >
+          <span style="margin: 0 0.5rem">›</span>
+          <span style="color: var(--text)">Add Collection</span>
+        </div>
+
+        <div class="form-card">
+          <div class="form-title">
+            <i
+              class="fa-solid fa-layer-group"
+              style="color: #6c63ff; margin-right: 0.5rem"
+            ></i
+            >Add New Collection
+          </div>
+
+          <form id="collectionForm" action="#" method="post">
+            <div class="form-group">
+              <label for="title">Collection Title</label>
+              <input
+                type="text"
+                id="title"
+                name="title"
+                placeholder="e.g. Drinks, Fruits…"
+                required
+              />
+            </div>
+
+            <div class="form-actions">
+              <a href="collections.html" class="btn btn-ghost"
+                ><i class="fa-solid fa-xmark"></i> Cancel</a
+              >
+              <button type="submit" class="btn btn-primary">
+                <i class="fa-solid fa-save"></i> Save Collection
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
