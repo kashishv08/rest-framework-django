@@ -9,63 +9,27 @@ from django.shortcuts import render
 from rest_framework.response import Response
 from rest_framework.decorators import api_view
 from rest_framework import status
-from rest_framework.generics import GenericAPIView
-from rest_framework.mixins import ListModelMixin, CreateModelMixin, UpdateModelMixin, DestroyModelMixin, RetrieveModelMixin
+from rest_framework.generics import ListCreateAPIView, RetrieveUpdateDestroyAPIView
 
 
 # Create your views here.
-class ProductList(ListModelMixin, CreateModelMixin, GenericAPIView):
+class ProductList(ListCreateAPIView):
     queryset = Product.objects.all()
     serializer_class = ProductSerialize
 
-    def get(self, request):
-        return self.list(request)
-
-    def post(self, request):
-        return self.create(request)
     
-class GetProduct(RetrieveModelMixin,UpdateModelMixin, DestroyModelMixin , GenericAPIView):
+class GetProduct(RetrieveUpdateDestroyAPIView):
     queryset = Product.objects.all()
     serializer_class = ProductSerialize
 
-    def put(self, request, pk):
-        return self.update(request, pk)
 
-    def delete(self, request, pk):
-        return self.destroy(request,pk)
-
-    def patch(self, request, pk):
-        return self.partial_update(request, pk)
-
-    def get(self, request, pk):
-        return self.retrieve(request, pk)
-
-
-class CollectionList(ListModelMixin,CreateModelMixin,GenericAPIView):
+class CollectionList(ListCreateAPIView):
     queryset = Collection.objects.all()
     serializer_class = CollectionSerializer
 
-    def get(self, request):
-        return self.list(request)
-
-    def post(self, request):
-        return self.create(request)
-
-class GetCollection(RetrieveModelMixin,UpdateModelMixin, DestroyModelMixin , GenericAPIView):
+class GetCollection(RetrieveUpdateDestroyAPIView):
     queryset = Collection.objects.all()
     serializer_class = CollectionSerializer
-
-    def get(self, request, pk):
-        return self.retrieve(request, pk)
-
-    def put(self, request, *args, **kwargs):
-        return self.update(request, *args, **kwargs)
-
-    def patch(self, request,  *args, **kwargs):
-        return self.partial_update(request,  *args, **kwargs)
-
-    def delete(self, request,  *args, **kwargs):
-        return self.destroy(request,  *args, **kwargs)
 
 
 
