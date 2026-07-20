@@ -9,25 +9,14 @@ from django.shortcuts import render
 from rest_framework.response import Response
 from rest_framework.decorators import api_view
 from rest_framework import status
-from rest_framework.generics import ListCreateAPIView, RetrieveUpdateDestroyAPIView
-
+from rest_framework.viewsets import ModelViewSet
 
 # Create your views here.
-class ProductList(ListCreateAPIView):
+class ProductModelView(ModelViewSet):
     queryset = Product.objects.all()
     serializer_class = ProductSerialize
 
-    
-class GetProduct(RetrieveUpdateDestroyAPIView):
-    queryset = Product.objects.all()
-    serializer_class = ProductSerialize
-
-
-class CollectionList(ListCreateAPIView):
-    queryset = Collection.objects.all()
-    serializer_class = CollectionSerializer
-
-class GetCollection(RetrieveUpdateDestroyAPIView):
+class CollectionModelView(ModelViewSet):
     queryset = Collection.objects.all()
     serializer_class = CollectionSerializer
 
