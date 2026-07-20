@@ -1,9 +1,9 @@
-from .views import views
+from . import views
 from django.urls import path
 
 urlpatterns = [
-    path('products/', views.home),
-    path('products/<int:id>', views.get_prod),
-    path('collections/', views.collection),
-    path('collections/<int:id>', views.get_Collection)
+    path('products/', views.ProductList.as_view()),
+    path('products/<int:id>', views.GetProduct.as_view()),
+    path('collections/', views.CollectionList.as_view()),
+    path('collections/<int:id>', views.GetCollection.as_view())
 ]
