@@ -4,17 +4,17 @@ from .models import Product , Collection
 
 # Create your models here.
 class CollectionSerializer(serializers.ModelSerializer):
-    # total_products = serializers.IntegerField(read_only=True)
+    total_products = serializers.IntegerField(read_only=True)
 
-    total_products = serializers.SerializerMethodField()
+    # total_products = serializers.SerializerMethodField()
     class Meta:
         model = Collection
         fields = [
             'id', 'title', 'total_products',
         ]
 
-    def get_total_products(self, obj):
-        return obj.product_set.count()
+    # def get_total_products(self, obj):
+    #     return obj.product_set.count()
 
 
 class ReadProductSerializer(serializers.ModelSerializer):

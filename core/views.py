@@ -11,10 +11,11 @@ from rest_framework.response import Response
 from rest_framework.decorators import api_view
 from rest_framework import status
 from rest_framework.viewsets import ModelViewSet
+from django.db.models import Count
 
 # Create your views here.
 class ProductModelView(ModelViewSet):
-    queryset = Product.objects.all()
+    queryset = Product.objects.select_related('collection').all()
     def get_serializer_class(self):
         if self.request.method == "GET":
             return ReadProductSerializer
@@ -22,7 +23,7 @@ class ProductModelView(ModelViewSet):
 
 
 class CollectionModelView(ModelViewSet):
-    queryset = Collection.objects.all()
+    queryset = Collection.objects.annotate(total_products=Count("product"))
     serializer_class = CollectionSerializer
 
 
